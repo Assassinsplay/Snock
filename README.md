@@ -1,0 +1,2 @@
+# Snock
+Server Minecraft
